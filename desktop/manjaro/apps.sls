@@ -269,7 +269,7 @@ privacy:
 
 {% load_yaml as pkgs %}
       # gnomecast-git - A native Linux GUI for casting local files to Chromecast devices
-      - gnomecast-git
+      # - gnomecast-git
       # mkchromecast-git - Cast Audio/Video to your Google Cast and Sonos Devices
       - mkchromecast-git
       # gnome-network-displays - Screencasting for GNOME. Supports the Miracast and Chromecast protocols
@@ -291,11 +291,8 @@ system-adm:
 
 # speech-to-speech (sts,stt,tts)
 {% load_yaml as pkgs %}
-      # - dsnote-git
-      # supersayer - Speech-to-text input tool for GNOME using whisper.cpp and PyGTK
-      # - supersayer
-      # speak-to-ai - Offline speech-to-text desktop application using Whisper
-      # - speak-to-ai
+      # handy - free and open source app for speech to text
+      - handy
 {% endload %}
 {{ aur_install("speech2speech-aur", pkgs) }}
 
@@ -318,9 +315,9 @@ system-adm:
 {% load_yaml as pkgs %}
       # activitywatch - automatically tracks how you spend time on your devices
       # XXX use rust server instead of python server. python server currently expects older python-flask
-      - activitywatch-git
-      - aw-awatcher
-      - aw-watcher-media-player
+      #- activitywatch-git
+      #- aw-awatcher
+      #- aw-watcher-media-player
 {% endload %}
 # aur_install("usage-tracking-aur", pkgs)
 
