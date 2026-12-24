@@ -29,8 +29,6 @@ android-tools:
       - qtscrcpy
       # android-apktool - tool for reengineering Android apk files
       - android-apktool
-      # FIXME-BUILD WORKS AS USER frida - Dynamic instrumentation toolkit for developers, reverse-engineers, and security researchers
-      - python-frida
       # apk-mitm - prepares Android APK files for HTTPS inspection
       - apk-mitm
       # adbfs-rootless-git - fuse filesystem over adb tool for android devices
@@ -53,9 +51,6 @@ android-tools:
 # add user to adbusers (udev management)
 {{ add_to_groups(user, ['adbusers']) }}
 
-
-# python-frida-tools - CLI tools for Frida.
-{{ pipx_install('frida-tools', user=user) }}
 
 # tap device script needs root, put it in /usr/local/sbin as root, so only root can modify it.
 #   should be safe to use as complete command line with parameter in sudoers.d/ without password,

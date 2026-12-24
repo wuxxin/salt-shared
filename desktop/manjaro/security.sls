@@ -5,6 +5,33 @@
 include:
   - android.tools
 
+reverse-engineering:
+  pkg.installed:
+    - pkgs:
+      # innoextract - extract installers created by Inno Setup
+      - innoextract
+      # ghidra - Software reverse engineering framework
+      - ghidra
+      # rz-ghidra - Deep ghidra decompiler integration for rizin and rz-cutter
+      - rz-ghidra
+      # rizin - disasm, debug, analyze and manipulate binary files
+      - rizin
+      # rz-cutter - Qt and C++ GUI for rizin reverse engineering framework
+      - rz-cutter
+# {% load_yaml as pkgs %}
+      # ida-free - feature full dissassembler
+      - ida-free
+      # imhex - Hex Editor for Reverse Engineers
+      - imhex-bin
+      # frida - Dynamic instrumentation toolkit for developers, reverse-engineers, and security researchers
+      - frida
+      # frida-tools - CLI tools for Frida
+      - frida-tools
+      # python-frida - Python bindings for Frida
+      - python-frida
+# {% endload %}
+# {{ aur_install("reverse-engineering-aur", pkgs) }}
+
 security-tools:
   pkg.installed:
     - pkgs:

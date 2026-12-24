@@ -4,6 +4,7 @@ forensic-packages:
       {# forensic #}
       - ext4magic   {# disk utility to recover files from ext3/4 partitions #}
       - cabextract  {# extract MS cab files #}
+      - innoextract {# extract installers created by Inno Setup #}
       - pff-tools   {# export PAB,PST and OST files (MS Outlook) #}
       - mmdb-bin    {# IP geolocation lookup command-line tool #}
       - fcrackzip   {# password cracker for zip archives #}

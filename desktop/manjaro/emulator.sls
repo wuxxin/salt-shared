@@ -43,7 +43,7 @@ libvirt:
 emulator-libvirt:
   pkg.installed:
     - pkgs:
-      - gnome-boxes    
+      - gnome-boxes
       - virt-manager
       - virt-viewer
       - spice-gtk
@@ -59,6 +59,8 @@ emulator-libvirt:
 {% load_yaml as pkgs %}
       # android-studio-canary - The Official Android IDE (Canary branch)
       - android-studio-canary
+      # android-cli - Google Android CLI prebuilt binary
+      - android-cli
 {% endload %}
 {{ aur_install("emulator-android-aur", pkgs, require= "pkg: emulator-libvirt") }}
 
